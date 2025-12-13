@@ -18,7 +18,7 @@ Here are some ideas to get you started:
 Strong focus on **API design, performance optimization, caching, CI/CD automation, and DevOps workflows**. Experienced in modernizing legacy systems and delivering reliable features in Agile environments.
 
 🌍 Currently in **Bahrain**  
-🚀 Open to relocation across **Europe (Netherlands, Germany, Ireland)**  
+🚀 Open to relocate  
 🌐 Portfolio: https://yashwanth-a-kosuru.com  
 💼 LinkedIn: https://www.linkedin.com/in/yashwanth-a-kosuru/
 
@@ -112,7 +112,7 @@ Strong focus on **API design, performance optimization, caching, CI/CD automatio
 ## 🏆 Achievements
 
 - 🏅 Rookie of the Year  
-- 🏅 Won **4 Awards** and earned **6 Appreciation Badges**
+- 🏅 Won **5 Awards** and earned **6 Appreciation Badges**
 - Client recognition for **on-time delivery and consistent contributions**
 - Architect award for **optimizing Jenkins pipelines** (20% faster deployments)
 - Leadership appreciation for **code quality, defect resolution, and production fixes**
