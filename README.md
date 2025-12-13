@@ -1,4 +1,6 @@
+![linked in banner](https://github.com/user-attachments/assets/441082a9-8c6f-4d01-805f-c9e9f98f6418)
 <!--
+
 **Yashwanthkosuru/Yashwanthkosuru** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
 Here are some ideas to get you started:
