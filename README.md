@@ -1,4 +1,4 @@
-<img width="2752" height="873" alt="Github Banner" src="https://github.com/user-attachments/assets/9c38b9bc-086d-4167-9117-c48e1c31d1f2" />
+![About Me](https://github.com/user-attachments/assets/9c38b9bc-086d-4167-9117-c48e1c31d1f2)
 <!--
 
 
