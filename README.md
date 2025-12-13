@@ -1,5 +1,6 @@
-![linked in banner](https://github.com/user-attachments/assets/441082a9-8c6f-4d01-805f-c9e9f98f6418)
+<img width="2752" height="873" alt="Github Banner" src="https://github.com/user-attachments/assets/9c38b9bc-086d-4167-9117-c48e1c31d1f2" />
 <!--
+
 
 **Yashwanthkosuru/Yashwanthkosuru** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
