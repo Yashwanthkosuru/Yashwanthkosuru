@@ -17,7 +17,7 @@ Here are some ideas to get you started:
 -->
 # 👋 Hi, I’m Yashwanth A Kosuru
 
-**Full Stack / Backend Software Engineer** with **4+ years of experience** building scalable, cloud-native, distributed systems using **Java, Spring Boot, GraphQL, Microservices, AWS & GCP**.  
+**Full Stack / Backend Software Engineer** with **5+ years of experience** building scalable, cloud-native, distributed systems using **Java, Spring Boot, GraphQL, Microservices, AWS & GCP**.  
 Strong focus on **API design, performance optimization, caching, CI/CD automation, and DevOps workflows**. Experienced in modernizing legacy systems and delivering reliable features in Agile environments.
 
 🌍 Currently in **Bahrain**  
